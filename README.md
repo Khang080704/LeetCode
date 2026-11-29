@@ -46,15 +46,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 25 | 03 | Longest Substring Without Repeating Characters | Medium | Hash Table, String, Sliding Window | 27/11/2026 |
 | 26 | 07 | Reverse Integer | Medium | Math | 28/11/2026 |
 | 27 | 144 | Binary Tree Preorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
-
+| 28 | 145 | Binary Tree Postorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
 
 # Statistics
 
 - Day: 25
 
-- Total solved: 27
+- Total solved: 28
 
-    - Easy: 21
+    - Easy: 22
 
     - Medium: 6
 

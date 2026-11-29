@@ -157,6 +157,7 @@
     <ClInclude Include="0025_03_LongestSubstringWithoutRepeatingCharacters.h" />
     <ClInclude Include="0026_07_ReverseInteger.h" />
     <ClInclude Include="0027_144_BInaryTreePreorderTraversal.h" />
+    <ClInclude Include="0028_145_BinaryTreePostorderTraversal.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
