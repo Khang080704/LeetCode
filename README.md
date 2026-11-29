@@ -45,15 +45,16 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 24 | 141 | Linked List Cycle | Easy | Floyd's Cycle Finding Algorithm | 26/11/2026 |
 | 25 | 03 | Longest Substring Without Repeating Characters | Medium | Hash Table, String, Sliding Window | 27/11/2026 |
 | 26 | 07 | Reverse Integer | Medium | Math | 28/11/2026 |
+| 27 | 144 | Binary Tree Preorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
 
 
 # Statistics
 
-- Day: 24
+- Day: 25
 
-- Total solved: 26
+- Total solved: 27
 
-    - Easy: 20
+    - Easy: 21
 
     - Medium: 6
 

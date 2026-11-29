@@ -104,5 +104,8 @@
     <ClInclude Include="0026_07_ReverseInteger.h">
       <Filter>Medium</Filter>
     </ClInclude>
+    <ClInclude Include="0027_144_BInaryTreePreorderTraversal.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

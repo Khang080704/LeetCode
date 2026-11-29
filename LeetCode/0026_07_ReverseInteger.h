@@ -45,7 +45,7 @@ namespace ReverseInteger {
                     return 0;
                 }
 
-                result += right * pow(10, exp);
+                result = result * 10 + right;
                 exp--;
 
 
