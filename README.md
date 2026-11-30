@@ -47,14 +47,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 26 | 07 | Reverse Integer | Medium | Math | 28/11/2026 |
 | 27 | 144 | Binary Tree Preorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
 | 28 | 145 | Binary Tree Postorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
+| 29 | 160 | Intersection of Two Linked Lists | Easy | Hash Table, Linked List, Two Pointers | 30/11/2026 |
 
 # Statistics
 
-- Day: 25
+- Day: 26
 
-- Total solved: 28
+- Total solved: 29
 
-    - Easy: 22
+    - Easy: 23
 
     - Medium: 6
 

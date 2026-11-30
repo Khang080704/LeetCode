@@ -2,6 +2,7 @@
 
 #include <vector>
 #include "0011_100_SameTree.h"
+#include <stack>
 
 
 /*
@@ -26,25 +27,60 @@
 namespace BinaryTreePreorderTraversal {
     using SameTree::TreeNode;
 
+    namespace Recursion {
+        class Solution {
+        public:
 
-    class Solution {
-    public:
+            void help(TreeNode* root, std::vector<int>& result) {
+                if (root == nullptr) {
+                    return;
+                }
 
-        void help(TreeNode* root, std::vector<int>& result) {
-            if (root == nullptr) {
-                return;
+                result.push_back(root->val);
+                help(root->left, result);
+                help(root->right, result);
             }
 
-            result.push_back(root->val);
-            help(root->left, result);
-            help(root->right, result);
-        }
+            std::vector<int> preorderTraversal(TreeNode* root) {
+                std::vector<int> result;
 
-        std::vector<int> preorderTraversal(TreeNode* root) {
-            std::vector<int> result;
+                help(root, result);
+                return result;
+            }
+        };
+    }
 
-            help(root, result);
-            return result;
-        }
-    };
+    namespace Stack {
+        class Solution {
+        public:
+            std::vector<int> preorderTraversal(TreeNode* root) {
+                std::stack<TreeNode*> stackTree;
+                std::vector<int> result;
+
+                stackTree.push(root);
+
+                while (!stackTree.empty()) {
+                    TreeNode* node = stackTree.top();
+                    stackTree.pop();
+
+                    if (node == nullptr) {
+
+                    }
+                    else {
+                        result.push_back(node->val);
+
+                        
+                        stackTree.push(node->right);
+                        stackTree.push(node->left);
+                    }
+
+                    
+                }
+                return result;
+            }
+
+        };
+    }
+
+    
 }

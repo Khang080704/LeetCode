@@ -2,6 +2,7 @@
 
 #include <vector>
 #include "0011_100_SameTree.h"
+#include <stack>
 
 /*
 * Given the root of a binary tree, return the postorder traversal of its nodes' values.
@@ -25,24 +26,41 @@
 namespace BinaryTreePostorderTraversal {
 	using SameTree::TreeNode;
 
-    class Solution {
-    public:
+    namespace Recursion {
+        class Solution {
+        public:
 
-        void help(TreeNode* root, std::vector<int>& result) {
-            if (root == nullptr) {
-                return;
+            void help(TreeNode* root, std::vector<int>& result) {
+                if (root == nullptr) {
+                    return;
+                }
+
+                help(root->left, result);
+                help(root->right, result);
+                result.push_back(root->val);
             }
 
-            help(root->left, result);
-            help(root->right, result);
-            result.push_back(root->val);
-        }
+            std::vector<int> postorderTraversal(TreeNode* root) {
+                std::vector<int> result;
 
-        std::vector<int> postorderTraversal(TreeNode* root) {
-            std::vector<int> result;
+                help(root, result);
+                return result;
+            }
+        };
+    }
 
-            help(root, result);
-            return result;
-        }
-    };
+    namespace Stack {
+        class Solution {
+        public:
+            std::vector<int> postorderTraversal(TreeNode* root) {
+                std::stack<TreeNode*> stackTree;
+                std::vector<int> result;
+
+                
+            }
+
+        };
+    }
+
+    
 }

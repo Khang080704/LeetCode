@@ -110,5 +110,8 @@
     <ClInclude Include="0028_145_BinaryTreePostorderTraversal.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0029_160_IntersectionOfTwoLinkedLists.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
