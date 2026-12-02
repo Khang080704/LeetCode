@@ -17,6 +17,7 @@
 #include "0022_121_BestTimeToBuyAndSellStock.h"
 #include "0025_03_LongestSubstringWithoutRepeatingCharacters.h"
 #include "0026_07_ReverseInteger.h"
+#include "0030_168_ExcelSheetColumnTitle.h"
 
 int main() {
 	std::cout << "Hello, World!" << std::endl;
@@ -30,6 +31,8 @@ int main() {
 
 	LongestSubstringWithoutRepeatingCharacters::test();
 	ReverseInteger::testReverseInteger();
+
+	ExcelSheetColumnTitle::testExcelSheetColumnTitle();
 
 	return 0;
 }

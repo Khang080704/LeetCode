@@ -159,6 +159,7 @@
     <ClInclude Include="0027_144_BInaryTreePreorderTraversal.h" />
     <ClInclude Include="0028_145_BinaryTreePostorderTraversal.h" />
     <ClInclude Include="0029_160_IntersectionOfTwoLinkedLists.h" />
+    <ClInclude Include="0030_168_ExcelSheetColumnTitle.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

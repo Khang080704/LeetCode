@@ -48,14 +48,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 27 | 144 | Binary Tree Preorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
 | 28 | 145 | Binary Tree Postorder Traversal | Easy | Stack, Tree, Depth-First Search, Binary Tree | 29/11/2026 |
 | 29 | 160 | Intersection of Two Linked Lists | Easy | Hash Table, Linked List, Two Pointers | 30/11/2026 |
+| 29 | 168 | Excel Sheet Column Title | Easy | Math, String | 02/12/2026 |
 
 # Statistics
 
-- Day: 26
+- Day: 27
 
-- Total solved: 29
+- Total solved: 30
 
-    - Easy: 23
+    - Easy: 24
 
     - Medium: 6
 

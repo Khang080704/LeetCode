@@ -113,5 +113,8 @@
     <ClInclude Include="0029_160_IntersectionOfTwoLinkedLists.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0030_168_ExcelSheetColumnTitle.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
