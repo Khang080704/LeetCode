@@ -18,6 +18,7 @@
 #include "0025_03_LongestSubstringWithoutRepeatingCharacters.h"
 #include "0026_07_ReverseInteger.h"
 #include "0030_168_ExcelSheetColumnTitle.h"
+#include "0031_171_ExcelSheetColumnNumber.h"
 
 int main() {
 	std::cout << "Hello, World!" << std::endl;
@@ -33,6 +34,7 @@ int main() {
 	ReverseInteger::testReverseInteger();
 
 	ExcelSheetColumnTitle::testExcelSheetColumnTitle();
+	ExcelSheetColumnNumber::testExcelSheetColumnNumber();
 
 	return 0;
 }
