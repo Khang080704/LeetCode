@@ -19,6 +19,7 @@
 #include "0026_07_ReverseInteger.h"
 #include "0030_168_ExcelSheetColumnTitle.h"
 #include "0031_171_ExcelSheetColumnNumber.h"
+#include "0032_190_ReverseBits.h"
 
 int main() {
 	std::cout << "Hello, World!" << std::endl;
@@ -35,6 +36,8 @@ int main() {
 
 	ExcelSheetColumnTitle::testExcelSheetColumnTitle();
 	ExcelSheetColumnNumber::testExcelSheetColumnNumber();
+
+	ReverseBits::testReverseBits();
 
 	return 0;
 }

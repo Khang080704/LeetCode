@@ -50,14 +50,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 29 | 160 | Intersection of Two Linked Lists | Easy | Hash Table, Linked List, Two Pointers | 30/11/2026 |
 | 30 | 168 | Excel Sheet Column Title | Easy | Math, String | 02/12/2026 |
 | 31 | 171 | Excel Sheet Column Number | Easy | Math, String | 03/12/2026 |
+| 32 | 190 | Reverse Bits | Easy | Bit Manipulation | 04/12/2026 |
 
 # Statistics
 
-- Day: 28
+- Day: 29
 
-- Total solved: 31
+- Total solved: 32
 
-    - Easy: 25
+    - Easy: 26
 
     - Medium: 6
 
