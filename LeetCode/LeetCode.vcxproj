@@ -162,6 +162,7 @@
     <ClInclude Include="0030_168_ExcelSheetColumnTitle.h" />
     <ClInclude Include="0031_171_ExcelSheetColumnNumber.h" />
     <ClInclude Include="0032_190_ReverseBits.h" />
+    <ClInclude Include="0033_191_NumberOf1Bits.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

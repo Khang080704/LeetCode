@@ -122,5 +122,8 @@
     <ClInclude Include="0032_190_ReverseBits.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0033_191_NumberOf1Bits.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
