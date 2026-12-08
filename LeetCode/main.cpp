@@ -20,6 +20,7 @@
 #include "0030_168_ExcelSheetColumnTitle.h"
 #include "0031_171_ExcelSheetColumnNumber.h"
 #include "0032_190_ReverseBits.h"
+#include "0034_202_HappyNumber.h"
 
 int main() {
 	std::cout << "Hello, World!" << std::endl;
@@ -38,6 +39,7 @@ int main() {
 	ExcelSheetColumnNumber::testExcelSheetColumnNumber();
 
 	ReverseBits::testReverseBits();
+	HappyNumber::testHappyNumber();
 
 	return 0;
 }

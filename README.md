@@ -52,14 +52,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 31 | 171 | Excel Sheet Column Number | Easy | Math, String | 03/12/2026 |
 | 32 | 190 | Reverse Bits | Easy | Bit Manipulation | 04/12/2026 |
 | 33 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 07/12/2026 |
+| 34 | 202 | Happy Number | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | 08/12/2026 |
 
 # Statistics
 
-- Day: 30
+- Day: 31
 
-- Total solved: 33
+- Total solved: 34
 
-    - Easy: 27
+    - Easy: 28
 
     - Medium: 6
 
