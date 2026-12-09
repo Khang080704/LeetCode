@@ -128,5 +128,8 @@
     <ClInclude Include="0034_202_HappyNumber.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0035_203_RemoveLinkedListElements.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

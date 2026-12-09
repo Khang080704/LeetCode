@@ -21,6 +21,7 @@
 #include "0031_171_ExcelSheetColumnNumber.h"
 #include "0032_190_ReverseBits.h"
 #include "0034_202_HappyNumber.h"
+#include "0035_203_RemoveLinkedListElements.h"
 
 int main() {
 	std::cout << "Hello, World!" << std::endl;
@@ -40,6 +41,7 @@ int main() {
 
 	ReverseBits::testReverseBits();
 	HappyNumber::testHappyNumber();
+	RemoveLinkedListElements::testRemoveLinkedListElements();
 
 	return 0;
 }
