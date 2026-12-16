@@ -165,6 +165,7 @@
     <ClInclude Include="0033_191_NumberOf1Bits.h" />
     <ClInclude Include="0034_202_HappyNumber.h" />
     <ClInclude Include="0035_203_RemoveLinkedListElements.h" />
+    <ClInclude Include="0036_205_IsomorphicStrings.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

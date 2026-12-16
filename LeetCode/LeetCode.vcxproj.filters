@@ -131,5 +131,8 @@
     <ClInclude Include="0035_203_RemoveLinkedListElements.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0036_205_IsomorphicStrings.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
