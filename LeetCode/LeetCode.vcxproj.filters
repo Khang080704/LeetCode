@@ -134,5 +134,8 @@
     <ClInclude Include="0036_205_IsomorphicStrings.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0037_206_ReverseLinkedList.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

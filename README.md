@@ -55,14 +55,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 34 | 202 | Happy Number | Easy | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | 08/12/2026 |
 | 35 | 203 | Remove Linked List Elements | Easy | Linked List, Recursion | 09/12/2026 |
 | 36 | 205 | Isomorphic Strings | Easy | Hash Table, String | 16/12/2026 |
+| 37 | 206 | Reverse Linked List | Easy | Linked List | 18/12/2026 |
 
 # Statistics
 
-- Day: 33
+- Day: 34
 
-- Total solved: 36
+- Total solved: 37
 
-    - Easy: 30
+    - Easy: 31
 
     - Medium: 6
 
