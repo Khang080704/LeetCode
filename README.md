@@ -56,14 +56,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 35 | 203 | Remove Linked List Elements | Easy | Linked List, Recursion | 09/12/2026 |
 | 36 | 205 | Isomorphic Strings | Easy | Hash Table, String | 16/12/2026 |
 | 37 | 206 | Reverse Linked List | Easy | Linked List | 18/12/2026 |
+| 38 | 217 | Contains Duplicate | Easy | Array, Hash Table, Sorting | 22/12/2026 |
 
 # Statistics
 
-- Day: 34
+- Day: 35
 
-- Total solved: 37
+- Total solved: 38
 
-    - Easy: 31
+    - Easy: 32
 
     - Medium: 6
 

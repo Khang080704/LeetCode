@@ -137,5 +137,8 @@
     <ClInclude Include="0037_206_ReverseLinkedList.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0038_217_ContainsDuplicate.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
