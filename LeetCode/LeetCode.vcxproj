@@ -168,6 +168,7 @@
     <ClInclude Include="0036_205_IsomorphicStrings.h" />
     <ClInclude Include="0037_206_ReverseLinkedList.h" />
     <ClInclude Include="0038_217_ContainsDuplicate.h" />
+    <ClInclude Include="0039_219_ContainsDuplicateII.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

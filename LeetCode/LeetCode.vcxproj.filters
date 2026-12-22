@@ -140,5 +140,8 @@
     <ClInclude Include="0038_217_ContainsDuplicate.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0039_219_ContainsDuplicateII.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
