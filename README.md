@@ -58,14 +58,15 @@ My daily journey of solving LeetCode problems using C++. This project is a back 
 | 37 | 206 | Reverse Linked List | Easy | Linked List | 18/12/2026 |
 | 38 | 217 | Contains Duplicate | Easy | Array, Hash Table, Sorting | 22/12/2026 |
 | 39 | 219 | Contains Duplicate II | Easy | Array, Hash Table, Sliding Window | 22/12/2026 |
+| 40 | 225 | Implement Stack Using Queues | Easy | Stack, Design, Queue | 24/12/2026 |
 
 # Statistics
 
-- Day: 35
+- Day: 36
 
-- Total solved: 39
+- Total solved: 40
 
-    - Easy: 33
+    - Easy: 34
 
     - Medium: 6
 

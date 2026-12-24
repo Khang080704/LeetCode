@@ -143,5 +143,8 @@
     <ClInclude Include="0039_219_ContainsDuplicateII.h">
       <Filter>Easy</Filter>
     </ClInclude>
+    <ClInclude Include="0040_225_ImplementStackUsingQueues.h">
+      <Filter>Easy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
